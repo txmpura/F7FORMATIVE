@@ -20,11 +20,11 @@
     main {
       flex: 1;
     }
-    .hero {
-      background: #000;
-      color: #fff;
-      padding: 3rem 1rem;
-    }
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: white;
+  padding: 5rem 1rem;
+}
     footer {
       background-color: #212529;
       color: #ced4da;
@@ -46,7 +46,7 @@
 
   <!-- Header / Navigation -->
   <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
       <div class="container">
         <a class="navbar-brand fw-bold" href="#">WebDev.io</a>
 
@@ -85,12 +85,20 @@
   <!-- Main Content -->
   <main id="home">
     <section class="hero text-center">
-      <div class="container">
-        <h1 class="display-5 fw-bold">Modern Front-End Web Development</h1>
-      </div>
+<div class="container">
+  <h1 class="display-5 fw-bold">Modern Front-End Web Development</h1>
+
+  <p class="lead mt-3">
+    Learn how HTML, CSS, JavaScript, and Bootstrap work together to build fast, responsive websites.
+  </p>
+
+  <a href="#features" class="btn btn-light btn-lg mt-3">
+    Learn More
+  </a>
+</div>
     </section>
 
-    <section id="features" class="container py-5">
+<section id="features" class="container py-5 my-5">
       <div class="row align-items-center g-4">
         <div class="col-12 col-md-8">
           <h2 class="h3 mb-3">Core Building Blocks</h2>
@@ -123,12 +131,12 @@
       </div>
     </section>
 
-    <section id="technologies" class="bg-light py-5">
+<section id="technologies" class="bg-light py-5 my-5">
       <div class="container">
         <h2 class="h3 text-center mb-4">Technologies</h2>
         <div class="row g-4 text-center">
           <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card tech-card h-100">
+<div class="card tech-card h-100 shadow-lg border-0 rounded-4">
               <div class="card-body">
                 <h3 class="h6 card-title">HTML</h3>
                 <p class="small text-muted mb-0">Provides the semantic structure and content of a web page.</p>
@@ -136,7 +144,7 @@
             </div>
           </div>
           <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card tech-card h-100">
+<div class="card tech-card h-100 shadow-lg border-0 rounded-4">
               <div class="card-body">
                 <h3 class="h6 card-title">CSS</h3>
                 <p class="small text-muted mb-0">Handles styling, layout, and the overall visual design.</p>
@@ -144,7 +152,7 @@
             </div>
           </div>
           <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card tech-card h-100">
+<div class="card tech-card h-100 shadow-lg border-0 rounded-4">
               <div class="card-body">
                 <h3 class="h6 card-title">JavaScript</h3>
                 <p class="small text-muted mb-0">Adds interactivity, logic, and dynamic behavior to pages.</p>
@@ -152,7 +160,7 @@
             </div>
           </div>
           <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card tech-card h-100">
+<div class="card tech-card h-100 shadow-lg border-0 rounded-4">
               <div class="card-body">
                 <h3 class="h6 card-title">Bootstrap</h3>
                 <p class="small text-muted mb-0">A CSS framework with ready-made components and grid utilities.</p>
@@ -160,7 +168,7 @@
             </div>
           </div>
           <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card tech-card h-100">
+<div class="card tech-card h-100 shadow-lg border-0 rounded-4">
               <div class="card-body">
                 <h3 class="h6 card-title">Responsive Design</h3>
                 <p class="small text-muted mb-0">Ensures layouts adapt smoothly across phones, tablets, and desktops.</p>
@@ -173,7 +181,7 @@
   </main>
 
   <!-- Footer -->
-  <footer id="contact" class="py-4 mt-auto">
+<footer id="contact" class="py-5 mt-auto">
     <div class="container text-center">
       <p class="mb-1">&copy; 2026 WebDev.io. All rights reserved.</p>
       <p class="mb-0 small">
