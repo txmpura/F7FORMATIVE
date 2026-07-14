@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Front-End Web Development</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+    }
+    .hero {
+      background: #000;
+      color: #fff;
+      padding: 3rem 1rem;
+    }
+    footer {
+      background-color: #212529;
+      color: #ced4da;
+    }
+    footer a {
+      color: #adb5bd;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+    .tech-card .card-title {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">WebDev.io</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#technologies">Technologies</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="home">
+    <section class="hero text-center">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Modern Front-End Web Development</h1>
+      </div>
+    </section>
+
+    <section id="features" class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-md-8">
+          <h2 class="h3 mb-3">Core Building Blocks</h2>
+          <p>
+            Modern front-end development starts with HTML5 for structuring content
+            semantically, CSS3 for styling and visual layout, and JavaScript for
+            adding interactivity and dynamic behavior to a page. Together, these
+            three technologies form the foundation of every website on the web.
+          </p>
+          <p>
+            On top of that foundation, frameworks like Bootstrap or Tailwind speed up
+            building responsive interfaces with pre-built grids and utility classes,
+            while a mobile-first approach ensures layouts are designed for small
+            screens first and scaled up gracefully to tablets and desktops.
+          </p>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h3 class="h6 card-title">The Core Technologies</h3>
+              <ul class="mb-0 ps-3 small">
+                <li class="mb-1"><strong>HTML:</strong> Structural foundation defining layout of text, images, and forms.</li>
+                <li class="mb-1"><strong>CSS:</strong> Controls visual presentation like colors, fonts, and responsive layouts.</li>
+                <li class="mb-1"><strong>JavaScript:</strong> Adds dynamic behavior and interactivity for animations, menus, and data.</li>
+                <li><strong>TypeScript:</strong> A typed superset of JavaScript used for large-scale, reliable apps.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="technologies" class="bg-light py-5">
+      <div class="container">
+        <h2 class="h3 text-center mb-4">Technologies</h2>
+        <div class="row g-4 text-center">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card tech-card h-100">
+              <div class="card-body">
+                <h3 class="h6 card-title">HTML</h3>
+                <p class="small text-muted mb-0">Provides the semantic structure and content of a web page.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card tech-card h-100">
+              <div class="card-body">
+                <h3 class="h6 card-title">CSS</h3>
+                <p class="small text-muted mb-0">Handles styling, layout, and the overall visual design.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card tech-card h-100">
+              <div class="card-body">
+                <h3 class="h6 card-title">JavaScript</h3>
+                <p class="small text-muted mb-0">Adds interactivity, logic, and dynamic behavior to pages.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card tech-card h-100">
+              <div class="card-body">
+                <h3 class="h6 card-title">Bootstrap</h3>
+                <p class="small text-muted mb-0">A CSS framework with ready-made components and grid utilities.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card tech-card h-100">
+              <div class="card-body">
+                <h3 class="h6 card-title">Responsive Design</h3>
+                <p class="small text-muted mb-0">Ensures layouts adapt smoothly across phones, tablets, and desktops.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2026 WebDev.io. All rights reserved.</p>
+      <p class="mb-0 small">
+        <a href="#home">Home</a> &middot;
+        <a href="#features">Features</a> &middot;
+        <a href="#technologies">Technologies</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
